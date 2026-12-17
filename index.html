@@ -1,0 +1,245 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Rainbow Six Siege Fan Page</title>
+
+    <meta
+      name="description"
+      content="A beginner website about Rainbow Six Siege."
+    />
+
+    <meta property="og:title" content="Rainbow Six Siege Fan Page" />
+
+    <meta property="og:type" content="website" />
+
+    <meta property="og:image" content="siege.jpg" />
+
+    <meta property="og:url" content="https://example.com/index.html" />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <script src="scripts.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>Rainbow Six Siege</h1>
+
+      <nav>
+        <a href="index.html">Home</a>
+
+        <a href="pages/gadgets.html">Gadgets</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>About the Game</h2>
+
+        <p>
+          Rainbow Six Siege is a tactical shooter game where two teams play
+          against each other. One team attacks and the other team defends.
+        </p>
+
+        <figure>
+          <img
+            src="assets/images/images.jpg"
+            alt="Rainbow Six Siege operators breaching a wall"
+          />
+
+          <figcaption>
+            Attackers breaching a reinforced wall during a match.
+          </figcaption>
+        </figure>
+
+        <div class="game-modes">
+          <h3>Main Game Modes</h3>
+
+          <ol>
+            <li>Bomb</li>
+
+            <li>Secure Area</li>
+
+            <li>Hostage</li>
+          </ol>
+        </div>
+      </section>
+
+      <article>
+        <h2>Game Terms</h2>
+
+        <dl>
+          <dt><abbr title="Rainbow Six Siege">R6S</abbr></dt>
+
+          <dd>The short name for Tom Clancy's Rainbow Six Siege.</dd>
+
+          <dt>Breaching</dt>
+
+          <dd>
+            Breaking through walls, floors, or barricades to enter a room.
+          </dd>
+
+          <dt>Operator</dt>
+
+          <dd>A playable character with a unique gadget and loadout.</dd>
+        </dl>
+
+        <p>
+          The game was released on
+
+          <time datetime="2015-12-01">December 1, 2015</time>.
+        </p>
+
+        <p>
+          One famous operator line is
+
+          <q
+            >A really big hole coming right up. Used by a opperator named
+            thermite</q
+          >
+        </p>
+
+        <blockquote cite="https://www.ubisoft.com/en-us/game/rainbow-six/siege">
+          Master the art of destruction and gadgetry in Tom Clancy's Rainbow Six
+          Siege.
+        </blockquote>
+
+        <p>Source: <cite>Ubisoft Official Website</cite></p>
+      </article>
+
+      <aside>
+        <h3>Quick Tip</h3>
+
+        <p>
+          Always use your <strong>drones</strong> during the prep phase so you
+
+          <em>know</em> where the defenders are hiding.
+        </p>
+      </aside>
+
+      <section id="showcase">
+        <h2>R6 Showcase</h2>
+
+        <p>
+          <strong>Superscript and Subscript:</strong> Some players use a 144Hz
+          monitor<sup>1</sup> and drink H<sub>2</sub>O between ranked matches.
+        </p>
+
+        <p>
+          <strong>Code and Preformatted Text:</strong> To check your ping
+          in-game, press the <code>Tab</code> key.
+        </p>
+
+        <pre>
+
+Team 1: Attackers (5 Players)
+
+Team 2: Defenders (5 Players)
+
+</pre
+        >
+      </section>
+    </main>
+
+    <footer>
+      <h2>This form is to study on how much people like to play seige</h2>
+      <p>It would be great if you submit yours now!</p>
+      <form method="POST" action="https://hotel-feedback.freecodecamp.org">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="full-name">Name (required):</label>
+          <input
+            type="text"
+            id="full-name"
+            name="name"
+            placeholder="e.g., John Doe"
+            required
+            size="20"
+          />
+          <br />
+          <label for="email">Email address (required):</label>
+          <input
+            placeholder="example@email.com"
+            required
+            id="email"
+            type="email"
+            name="email"
+            size="20"
+          />
+          <br />
+          <label for="age">Age (optional):</label>
+          <input type="number" name="age" id="age" min="3" max="100" />
+        </fieldset>
+        <fieldset>
+          <legend>Is this your first time playing seige?</legend>
+          <input id="yes-option" type="radio" name="hotel-stay" value="yes" />
+          <label for="yes-option">Yes</label>
+          <input id="no-option" type="radio" name="hotel-stay" value="no" />
+          <label for="no-option">No</label>
+        </fieldset>
+        <fieldset>
+          <legend>
+            IF you have who is ur favorite operator?(Check all that apply)
+          </legend>
+
+          <input type="checkbox" id="ads" name="choice" value="ads" />
+          <label for="ads">Buck</label>
+
+          <input
+            type="checkbox"
+            id="recommendation"
+            name="choice"
+            value="recommendation"
+          />
+          <label for="recommendation">Ash</label>
+
+          <input type="checkbox" id="location" name="choice" value="location" />
+          <label for="location">Ace</label>
+
+          <input
+            checked
+            type="checkbox"
+            id="reputation"
+            name="choice"
+            value="reputation"
+          />
+          <label for="reputation">Thermite</label>
+
+          <input type="checkbox" id="price" name="choice" value="price" />
+          <label for="price">Twitch</label>
+        </fieldset>
+        <fieldset>
+          <legend>What map and operator do u think goes good together?</legend>
+
+          <label for="service">I think</label>
+
+          <select name="service" id="service">
+            <option value="Thermite">Thermite</option>
+            <option value="Ace">Ace</option>
+            <option value="Buck">Buck</option>
+            <option value="Twitch">Twitch</option>
+            <option selected value="Ash">Ash</option>
+          </select>
+
+          <label for="food">Goes good with</label>
+
+          <select name="food" id="food">
+            <option value="Border">Border</option>
+            <option value="Oregen">Oregen</option>
+            <option value="Clubhouse">Clubhouse</option>
+            <option value="Chalet">Chalet</option>
+            <option selected value="Coastline">Coastline</option>
+          </select>
+        </fieldset>
+
+        <label for="comments">Other Comments?</label>
+        <textarea cols="30" rows="10" name="comments" id="comments"></textarea>
+      </form>
+    </footer>
+  </body>
+</html>
